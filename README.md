@@ -1,5 +1,7 @@
 # TheAnalyst-Journey
 
+[Voxfield live demo](https://reviewlens-analytics-demo.vercel.app/) · [Project files](Voxfield/) · [ReviewLens live demo](https://reviewlens-hd.vercel.app/)
+
 Hi, I'm Harsha Krishna Divate — a recent BCA graduate from India, currently building my way into the world of Data Analytics and AI/ML, with a dream of studying through the Erasmus Mundus program in Europe.
 
 This repository is a living portfolio — part journal, part project space — where I document my daily efforts, learning progress, and project work that reflect my interest in:
